@@ -70,3 +70,9 @@ optional battery status. Missing services remain unavailable. Network/audio
 are event-driven; host statistics sample every 5 seconds only while expanded,
 and the clock updates at minute boundaries. Narrow and top-edge layouts are
 supported. See [interaction and data boundaries](docs/status-calendar.md).
+
+## License
+
+`LicenseRef-MITNC-1.0`
+
+- Supplemental addendum: [LICENSE-MITNC-1.0](LICENSE-MITNC-1.0) (NO CLAUDE License / `MITNC-1.0`, referencing <https://github.com/the-shop/mitnc>; applies to Shipyard Products original works and modifications only while preserving upstream/third-party notices).
